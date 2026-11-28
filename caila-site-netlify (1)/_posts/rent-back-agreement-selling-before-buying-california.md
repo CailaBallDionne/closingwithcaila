@@ -1,7 +1,7 @@
 ---
 title: "Selling Before You Buy: How a Rent-Back Agreement Buys You Time Without Taking on Debt"
 date: 2026-08-31T00:00:00.000Z
-updated: 2026-11-07T12:00:00.000Z
+updated: 2026-11-28T12:00:00.000Z
 category: Sellers
 excerpt: "If buying before you sell means borrowing against equity you haven't cashed out yet, selling before you buy has the opposite problem: what do you do between closing on your old house and finding your next one? Here's how a rent-back agreement lets you sell now, keep the keys a little longer, and skip the HELOC or bridge loan entirely, plus the California-specific rules that determine how long you actually get."
 ---
@@ -16,7 +16,7 @@ No interest, no HELOC application, no bridge loan fees. But it comes with real l
 
 The [buy-before-you-sell piece](https://closingwithcaila.com/blog/buying-before-you-sell-down-payment-options) covered why a sale-contingent offer struggles in a market like the Foothills: sellers can and do pass on contingent offers when they've got cleaner ones sitting right next to them. Everything in that post, the HELOC, the bridge loan, the Buy Before You Sell program, was about letting you make a non-contingent offer on your next house before your current one sells.
 
-Selling before you buy flips that: instead of borrowing against your equity to buy first, you sell first, walk away with your full sale proceeds in hand with nothing owed against them, and use a rent-back to buy yourself a window to find and close on the next house. No debt, no interest rate, no program fee.
+Selling before you buy flips that: instead of borrowing against your equity to buy first, you sell first, walk away with your full sale proceeds in hand with nothing owed against them, and use a rent-back to buy yourself a window to find and close on the next house. No debt, no interest rate, no program fee. To see what those proceeds look like after closing costs, here is [what it costs to sell a home in California](https://closingwithcaila.com/blog/what-it-costs-to-sell-a-home-california).
 
 The tradeoff is time, and what that time buys you. A HELOC or bridge loan gives you months to shop for your next home, and it also means you move out of your current one before it goes on the market, so it gets fixed up and staged empty instead of around your daily life, which tends to show better and sell for more. A rent-back gives you weeks, not months, and works the other way: you're staging and selling while you're still living there. You and your stuff are still in the house, which limits how much you can actually stage it, and you're on the hook for keeping it walkthrough-ready at all times (since turning down a short-notice showing can mean losing out on the buyer who would've made the best offer).
 
