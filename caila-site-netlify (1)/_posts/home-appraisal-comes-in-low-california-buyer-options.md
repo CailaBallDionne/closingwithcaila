@@ -1,6 +1,7 @@
 ---
 title: "What Happens When a Home Appraises Below Your Offer Price in California (and Your Options if It Does)"
 date: 2026-11-16T12:00:00.000Z
+updated: 2026-11-28T12:00:00.000Z
 category: Buyers
 excerpt: "Your offer was accepted, and then the appraisal came in lower than the price. Here is what an appraisal gap is, why it matters for your loan, and the real options California buyers have, from a reconsideration of value to covering the difference in cash."
 ---
@@ -72,7 +73,7 @@ Timing matters here. In the standard C.A.R. residential purchase agreement, cont
 
 ### What If You Already Removed the Appraisal Contingency?
 
-Then the picture changes. If the appraisal contingency has been removed or waived and the home appraises low, you may be expected to cover the gap in cash or risk losing your deposit. This is one of the real risks of waiving the appraisal contingency, and it is worth a direct conversation with your agent before you sign off on removing it.
+Then the picture changes. If the appraisal contingency has been removed or waived and the home appraises low, you may be expected to cover the gap in cash or risk losing your [deposit](https://closingwithcaila.com/blog/earnest-money-deposit-california). This is one of the real risks of waiving the appraisal contingency, and it is worth a direct conversation with your agent before you sign off on removing it.
 
 ## Appraisal Gap Coverage in Your Offer
 
