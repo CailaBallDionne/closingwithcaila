@@ -1,7 +1,7 @@
 ---
 title: "What Happens After Your Offer Is Accepted in California: The Escrow Timeline, Step by Step"
 date: 2026-10-24T12:00:00.000Z
-updated: 2026-11-16T12:00:00.000Z
+updated: 2026-11-28T12:00:00.000Z
 category: Buyers
 excerpt: "Your offer was accepted. Now what? Here is the California escrow timeline from accepted offer to keys in hand, including the deadlines that matter and what you need to do at each stage."
 ---
@@ -39,7 +39,7 @@ One habit worth building right away: if an email ever arrives with new or change
 
 ## Within 3 Business Days: Your Earnest Money Deposit
 
-Your earnest money deposit is the good-faith money that shows the seller you are serious, typically [1 to 3 percent of the purchase price](https://baylegal.com/?p=23078). It goes into escrow, not to the seller, and under the standard contract it is typically due within three business days of acceptance.
+Your [earnest money deposit](https://closingwithcaila.com/blog/earnest-money-deposit-california) is the good-faith money that shows the seller you are serious, typically [1 to 3 percent of the purchase price](https://baylegal.com/?p=23078). It goes into escrow, not to the seller, and under the standard contract it is typically due within three business days of acceptance.
 
 Ask your lender how they want the deposit documented, especially if any of it came from a family member. If that applies to you, my post on [down payment gift funds](https://closingwithcaila.com/blog/down-payment-gift-funds-california) covers what to have ready.
 
@@ -55,7 +55,7 @@ Read every page. This is where the seller shares what they know about the home's
 
 This is the busiest stretch, and it runs on your contingencies. [In California, the default period to investigate the property is 17 days](https://garmolaw.com/what-contingencies-should-be-in-your-california-real-estate-contract/). Here is what typically happens inside that window:
 
-**Inspections.** A licensed inspector goes through the home top to bottom. Depending on the property, you may also bring in specialists, such as a roofer, a sewer line inspector, or a foundation expert. Once you have the reports, you can generally ask for repairs or a credit, move forward as is, or cancel under your inspection contingency and (crucially) receive your earnest money deposit back.
+**Inspections.** A licensed inspector goes through the home top to bottom. Depending on the property, you may also bring in specialists, such as a roofer, a [sewer line inspector](https://closingwithcaila.com/blog/sewer-lateral-older-home-inspections-california), or a foundation expert. Once you have the reports, you can generally ask for repairs or a credit, move forward as is, or cancel under your inspection contingency and (crucially) receive your earnest money deposit back.
 
 **Title review.** The title company issues a preliminary title report showing what is attached to the property, like liens and easements. Read it, and ask questions about anything that looks unfamiliar.
 
