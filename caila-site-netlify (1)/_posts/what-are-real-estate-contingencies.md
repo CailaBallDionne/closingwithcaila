@@ -1,7 +1,7 @@
 ---
 title: "Real Estate Contingencies Explained: Every Type and What It Means for Buyers and Sellers"
 date: 2026-06-16T00:00:00.000Z
-updated: 2026-11-16T12:00:00.000Z
+updated: 2026-11-28T12:00:00.000Z
 category: Buyers
 excerpt: "Inspection, appraisal, financing, title and more. Here is what every real estate contingency actually means, what happens if it is not met, and what it means to waive one, for buyers and sellers in California."
 ---
@@ -25,7 +25,7 @@ Whether you are buying in Southern California or getting ready to sell, here is 
 
 This is the one almost everyone keeps, even in a competitive market, and for good reason. Once your offer is accepted, [escrow opens and the inspection period kicks in](https://closingwithcaila.com/blog/what-happens-after-offer-accepted-california-escrow-timeline). Your contract will spell out the exact number of days, but it typically falls somewhere in the 10 to 17 day range.
 
-During that window, a licensed inspector goes through the property top to bottom: roof, foundation, electrical, plumbing, the works. This is also the time to read the [seller's disclosures](https://closingwithcaila.com/blog/california-seller-disclosures-tds-spq-avid-nhd) alongside the report, since the two together tell you more than either does alone. Once you have the report, you generally have three options: request repairs or a credit from the seller, cancel the contract and get your deposit back, or decide the issues are minor enough to move forward as-is.
+During that window, a licensed inspector goes through the property top to bottom: roof, foundation, electrical, plumbing, the works. On an older home, ask whether a sewer scope belongs on that list, which I cover in my guide to [sewer laterals and older-home inspections](https://closingwithcaila.com/blog/sewer-lateral-older-home-inspections-california). This is also the time to read the [seller's disclosures](https://closingwithcaila.com/blog/california-seller-disclosures-tds-spq-avid-nhd) alongside the report, since the two together tell you more than either does alone. Once you have the report, you generally have three options: request repairs or a credit from the seller, cancel the contract and get your deposit back, or decide the issues are minor enough to move forward as-is.
 
 In the Foothills, this window is also when you want [real homeowners insurance quotes](https://closingwithcaila.com/blog/foothills-homeowners-insurance-after-eaton-fire) in hand. Premiums here can vary a lot from one house to the next, and it's much better to learn the number while you still have room to renegotiate or walk away.
 
@@ -39,7 +39,7 @@ Your lender requires an appraisal to confirm the home is actually worth what the
 
 **The financing contingency, also called the loan contingency, protects you if you are ultimately unable to secure the loan you need to close.**
 
-Like the inspection period, your contract will specify an exact loan contingency deadline. Ask your agent or lender for the specific number once you are under contract. Once that period passes, or once you waive it, you have largely accepted the risk that if your financing falls apart later for any reason, you could lose your earnest money deposit with no way back. This is one worth thinking through carefully before letting it go.
+Like the inspection period, your contract will specify an exact loan contingency deadline. Ask your agent or lender for the specific number once you are under contract. Once that period passes, or once you waive it, you have largely accepted the risk that if your financing falls apart later for any reason, you could lose your [earnest money deposit](https://closingwithcaila.com/blog/earnest-money-deposit-california) with no way back This is one worth thinking through carefully before letting it go.
 
 Getting a real [pre-approval, not just a pre-qualification](https://closingwithcaila.com/blog/pre-approval-vs-pre-qualification), before you write an offer is what keeps this contingency more of a formality than a real risk. If your financing is genuinely solid going in, the loan contingency period should confirm what you already know rather than surface a surprise.
 
