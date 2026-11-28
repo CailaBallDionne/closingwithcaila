@@ -1,6 +1,7 @@
 ---
 title: "California Seller Disclosures Explained: TDS, SPQ, AVID, and NHD (Plus What Changed in 2026)"
 date: 2026-10-18T12:00:00.000Z
+updated: 2026-11-28T12:00:00.000Z
 category: Sellers
 excerpt: "California sellers hand buyers a stack of disclosure forms with confusing acronyms. Here is what the TDS, SPQ, AVID, and NHD each cover, who fills them out, when buyers get them, and what is new for 2026."
 ---
@@ -53,7 +54,7 @@ The AVID is where the agent has homework. Under [Civil Code Section 2079](https:
 
 Two things to understand about it:
 
-- **It is a visual walk-through, not a home inspection.** The form itself says the agent's inspection is not intended to replace any other type of inspection. Your agent is not crawling the attic with a flashlight and a moisture meter.
+- **It is a visual walk-through, not a home inspection.** The form itself says the agent's inspection is not intended to replace any other type of inspection. Your agent is not crawling the attic with a flashlight and a moisture meter. On an older home, a [sewer scope](https://closingwithcaila.com/blog/sewer-lateral-older-home-inspections-california) is one of the add-on inspections worth asking about.
 
 - **Both sides do one.** The listing agent completes an AVID, and the buyer's agent completes their own based on their own visit.
 
