@@ -1,6 +1,7 @@
 ---
 title: "La Cañada Flintridge, La Crescenta, or Montrose: Which One Fits You?"
 date: 2026-11-23T12:00:00.000Z
+updated: 2026-12-07T12:00:00.000Z
 category: Buyers
 excerpt: "A side-by-side look at La Cañada Flintridge, La Crescenta (91214), and Montrose (91020): what each feels like to live in, plus median prices, price per square foot, days on market, home and lot size, schools, and local government."
 ---
@@ -54,7 +55,7 @@ For the three months ending November 21, 2026, I compared the two areas with eno
 
 La Cañada Flintridge had 42 closed sales, a median sale price of $2,325,000, a median of 13 days on market, and about 66 percent of homes selling above original list price. La Crescenta had 48 closed sales, a median sale price of $1,307,500, a median of 23 days on market, and about 43 percent selling above original list price.
 
-In other words, over the last few months La Cañada Flintridge sales moved faster and more often above asking than La Crescenta's did, compared with a 12-month picture where the two looked close. That's one quarter of data, so I wouldn't build a prediction on it, but it's the kind of detail that's useful to know before you write an offer in either place. My monthly updates for [La Crescenta][(https://closingwithcaila.com/blog/la-crescenta-market-update-september-2026](https://closingwithcaila.com/blog/la-crescenta-market-update-october-2026)) and [La Cañada Flintridge][(https://closingwithcaila.com/blog/la-canada-flintridge-market-update-september-2026](https://closingwithcaila.com/blog/la-canada-flintridge-market-update-october-2026)) go deeper on supply, pending sales, and month-over-month movement.
+In other words, over the last few months La Cañada Flintridge sales moved faster and more often above asking than La Crescenta's did, compared with a 12-month picture where the two looked close. That's one quarter of data, so I wouldn't build a prediction on it, but it's the kind of detail that's useful to know before you write an offer in either place. My monthly updates for [La Crescenta](https://closingwithcaila.com/blog/la-crescenta-market-update-november-2026) and [La Cañada Flintridge](https://closingwithcaila.com/blog/la-canada-flintridge-market-update-november-2026) go deeper on supply, pending sales, and month-over-month movement.
 
 ## How the Price Ranges Compare
 

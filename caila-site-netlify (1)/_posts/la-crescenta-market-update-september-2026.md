@@ -1,7 +1,7 @@
 ---
 title: "La Crescenta Real Estate Market Update: What Changed (and What Didn't) From September 2025 to September 2026"
 date: 2026-10-02T12:00:00.000Z
-updated: 2026-11-07T12:00:00.000Z
+updated: 2026-12-07T12:00:00.000Z
 category: Market
 excerpt: "A full year-over-year look at the La Crescenta housing market for September, covering single family homes, the condo segment, and the local rental market, plus a second straight month of cooling."
 ---
@@ -12,7 +12,7 @@ Two months of cooler numbers is starting to look less like a blip and more like 
 
 That's the headline. Here's what's underneath it.
 
-*Looking for the most current numbers? The October updates are out for [La Crescenta](https://closingwithcaila.com/blog/la-crescenta-market-update-october-2026) and [La Cañada Flintridge](https://closingwithcaila.com/blog/la-canada-flintridge-market-update-october-2026).*
+*Looking for the most current numbers? The November updates are out for [La Crescenta](https://closingwithcaila.com/blog/la-crescenta-market-update-november-2026) and [La Cañada Flintridge](https://closingwithcaila.com/blog/la-canada-flintridge-market-update-november-2026).*
 
 ## September Looked a Lot Like August
 

@@ -1,7 +1,7 @@
 ---
 title: "La Cañada Flintridge Real Estate Market Update: What Changed (and What Didn't) From October 2025 to October 2026"
 date: 2026-11-07T12:00:00.000Z
-updated: 2026-11-23T12:00:00.000Z
+updated: 2026-12-07T12:00:00.000Z
 category: Market
 excerpt: "A full year-over-year look at the La Cañada Flintridge housing market for October, covering single family homes and the small condo segment, in a month when supply stayed looser than a year ago while La Crescenta tightened."
 ---
@@ -9,6 +9,8 @@ excerpt: "A full year-over-year look at the La Cañada Flintridge housing market
 Last month I finally gave La Cañada its own deep dive. This month, I'm glad that I did. While the market story tends to be synonymous between these sister areas, in October the stories were on opposite ends of the bookshelf. While [La Crescenta's October numbers](https://closingwithcaila.com/blog/la-crescenta-market-update-october-2026) tightened, La Cañada's ended up looser than they were a year ago, and that contrast is the story this month.
 
 Let's take a look at La Cañada Flintridge's market data: October 2025 compared to October 2026, plus the trailing twelve months of MLS data, for single family homes and the small condo segment. If you missed [last month's La Cañada update](https://closingwithcaila.com/blog/la-canada-flintridge-market-update-september-2026), it's worth a skim for the comparison.
+
+*Looking for the most current numbers? The November updates are out for [La Crescenta](https://closingwithcaila.com/blog/la-crescenta-market-update-november-2026) and [La Cañada Flintridge](https://closingwithcaila.com/blog/la-canada-flintridge-market-update-november-2026).*
 
 A quick note on the data: these numbers come from MLS reports I pulled on November 6, 2026. MLS counts get revised as late-reported sales come in, so every comparison below uses the current figures.
 
