@@ -1,7 +1,7 @@
 ---
 title: "California Seller Disclosures Explained: TDS, SPQ, AVID, and NHD (Plus What Changed in 2026)"
 date: 2026-10-18T12:00:00.000Z
-updated: 2026-11-28T12:00:00.000Z
+updated: 2026-12-13T12:00:00.000Z
 category: Sellers
 excerpt: "California sellers hand buyers a stack of disclosure forms with confusing acronyms. Here is what the TDS, SPQ, AVID, and NHD each cover, who fills them out, when buyers get them, and what is new for 2026."
 ---
@@ -78,7 +78,7 @@ The NHD answers a different question: where does the property sit on the map? Un
 
 You do not research this yourself. The statement is typically prepared from a report by an independent third-party provider, and the form includes an acknowledgment that [the seller and agent used good faith in selecting that provider](https://codes.findlaw.com/ca/civil-code/civ-sect-1103-2/). The same section also states that the NHD does not constitute all of the seller's or agent's disclosure obligations. It is one piece of the packet, not a substitute for the rest.
 
-Here in the Foothills, fire hazard severity zones are a big enough part of the local conversation that it is worth reading your own NHD carefully before a buyer does. Buyers here are also thinking about [homeowners insurance in the Foothills](https://closingwithcaila.com/blog/foothills-homeowners-insurance-after-eaton-fire), so the more you know about your property's zones, the better prepared you are for those questions. Surprises are better when they are in your hands first.
+Here in the Foothills, [fire hazard severity zones](https://closingwithcaila.com/blog/fire-hazard-severity-zones-foothills-california) are a big enough part of the local conversation that it is worth reading your own NHD carefully before a buyer does. Buyers here are also thinking about [homeowners insurance in the Foothills](https://closingwithcaila.com/blog/foothills-homeowners-insurance-after-eaton-fire), so the more you know about your property's zones, the better prepared you are for those questions. Surprises are better when they are in your hands first.
 
 ## What changed in 2026
 

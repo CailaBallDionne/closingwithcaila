@@ -1,6 +1,7 @@
 ---
 title: "Your First 30 Days as a California Homeowner: What to Do After Closing"
 date: 2026-10-31T12:00:00.000Z
+updated: 2026-12-13T12:00:00.000Z
 category: Buyers
 excerpt: "You have the keys. Now what? Here is a practical checklist for your first 30 days as a California homeowner, from rekeying the locks to the supplemental tax bill that catches many new buyers off guard."
 ---
@@ -53,7 +54,7 @@ California reassesses a property when ownership changes, and [state law sets the
 
 Two things surprise new owners. First, the timing: the bill can take weeks or months to arrive, depending on how busy the county offices are, and the due dates printed on it depend on when it is mailed. Second, the payer: [LA County's Treasurer and Tax Collector tells owners not to expect their lender to pay supplemental bills](https://ttc.lacounty.gov/wp-content/uploads/2024/09/TOP-FIVE-DOS-AND-DONTS-INSERT.pdf), and to contact the lender about them.
 
-So ask your lender early how supplemental bills are handled, and set aside money for it. How much it is depends on your price and the property's previous assessed value, and your lender or the Assessor's Office can help you estimate it.
+So ask your lender early how supplemental bills are handled, and set aside money for it. How much it is depends on your price and the property's previous assessed value, and your lender or the Assessor's Office can help you estimate it. My [guide to supplemental property tax bills](https://closingwithcaila.com/blog/supplemental-property-tax-bill-california) walks through the math and what to do when it arrives.
 
 ### The homeowners' exemption
 
@@ -71,7 +72,7 @@ One more caution from the escrow side: if anyone ever contacts you about changin
 
 ## If You Bought in the Foothills
 
-Many homes in the area sit on hillsides or in or near fire hazard zones, depending on the exact address. In your first month, take a walk around the property and look at where water drains, the condition of any retaining walls, and the vents and roof. [California's Safer from Wildfires regulation lists mitigation steps that insurers must recognize with discounts](https://www.insurance.ca.gov/01-consumers/200-wrr/Safer-from-Wildfires.cfm), so it is worth asking your insurance agent what applies. If you want a refresher on what to look for outside, my [open house checklist](https://closingwithcaila.com/blog/what-to-look-for-at-an-open-house-foothills) covers it.
+Many homes in the area sit on hillsides or in or near [fire hazard zones](https://closingwithcaila.com/blog/fire-hazard-severity-zones-foothills-california), depending on the exact address. In your first month, take a walk around the property and look at where water drains, the condition of any retaining walls, and the vents and roof. [California's Safer from Wildfires regulation lists mitigation steps that insurers must recognize with discounts](https://www.insurance.ca.gov/01-consumers/200-wrr/Safer-from-Wildfires.cfm), so it is worth asking your insurance agent what applies. If you want a refresher on what to look for outside, my [open house checklist](https://closingwithcaila.com/blog/what-to-look-for-at-an-open-house-foothills) covers it.
 
 ## Frequently Asked Questions
 

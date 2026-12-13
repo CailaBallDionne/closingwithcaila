@@ -1,6 +1,7 @@
 ---
 title: "Supplemental Property Tax Bills in California: The Second Bill That Shows Up After You Close"
 date: 2026-12-09T12:00:00.000Z
+updated: 2026-12-13T12:00:00.000Z
 category: Buyers
 excerpt: "You closed, you unpacked, and then a second property tax bill arrives. Here is how California supplemental tax bills work, how to estimate yours, and what to do before it lands."
 ---
@@ -58,7 +59,7 @@ Most sales do, since a sale is a change in ownership. Completed new construction
 
 ## Bottom line
 
-A supplemental tax bill is not a penalty or a mistake. It is the county catching up to the price you paid, and it is a predictable cost of buying in California that is easy to miss because it does not come through escrow. Build it into your budget alongside the down payment and closing costs, and if you want to understand what the timeline looks like leading up to it, my post on [what happens between an accepted offer and closing](https://closingwithcaila.com/blog/what-happens-after-offer-accepted-california-escrow-timeline) is a good place to start.
+A supplemental tax bill is not a penalty or a mistake. It is the county catching up to the price you paid, and it is a predictable cost of buying in California that is easy to miss because it does not come through escrow. Build it into your budget alongside the down payment, closing costs, and, for some Foothills homes, the [defensible space upkeep that comes with a fire hazard severity zone](https://closingwithcaila.com/blog/fire-hazard-severity-zones-foothills-california), and if you want to understand what the timeline looks like leading up to it, my post on [what happens between an accepted offer and closing](https://closingwithcaila.com/blog/what-happens-after-offer-accepted-california-escrow-timeline) is a good place to start.
 
 I am not a tax advisor or a lender, so your county and your lender have the final word on your numbers. But if you are still researching and want to talk through what buying in the Foothills would really look like, including the costs that show up after closing, [let's talk](https://closingwithcaila.com/contact).
 

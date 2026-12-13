@@ -1,7 +1,7 @@
 ---
 title: "What to Look For at an Open House: A Walkthrough Checklist for Foothills Buyers"
 date: 2026-10-26T12:00:00.000Z
-updated: 2026-12-07T12:00:00.000Z
+updated: 2026-12-13T12:00:00.000Z
 category: Buyers
 excerpt: "An open house is a low-pressure look at a home, but staging makes it easy to miss what matters. Here is what to check outside and inside, what to ask the agent hosting, and what to do before you leave."
 ---
@@ -73,7 +73,7 @@ The host represents the seller and may not be able to answer everything. For any
 - Is the disclosure package available to review, and what is in it? My guide to [California seller disclosures](https://closingwithcaila.com/blog/california-seller-disclosures-tds-spq-avid-nhd) explains each form.
 - What work has been done recently, and was it permitted?
 - When were the roof, water heater, AC, and furnace last replaced or serviced?
-- Is the home in a fire hazard zone, and what hardening has been done?
+- Is the home in a [fire hazard zone](https://closingwithcaila.com/blog/fire-hazard-severity-zones-foothills-california), and what hardening has been done?
 - If there is an HOA, what are the dues, and are the documents available? My [guide to buying a condo](https://closingwithcaila.com/blog/buying-a-condo-los-angeles-hoa-guide) covers what to look for.
 - Does the seller have a preferred closing date, or want to stay after closing with a [rent-back](https://closingwithcaila.com/blog/rent-back-agreement-selling-before-buying-california)?
 

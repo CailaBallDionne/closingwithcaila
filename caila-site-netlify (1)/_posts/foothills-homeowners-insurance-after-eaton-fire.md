@@ -1,7 +1,7 @@
 ---
 title: "Homeowners Insurance in the Foothills After the Eaton Fire: What Buyers and Owners Need to Know"
 date: 2026-09-28T12:00:00.000Z
-updated: 2026-12-07T12:00:00.000Z
+updated: 2026-12-13T12:00:00.000Z
 category: Buyers
 excerpt: "Premiums in La Crescenta, La Cañada Flintridge and the rest of the Foothills have changed dramatically since the Eaton Fire. Here's how the FAIR Plan and a companion policy work together, what the October 2026 FAIR Plan rate increase means, and what to do before you're in escrow."
 ---
@@ -63,7 +63,7 @@ The bigger picture: [California's Sustainable Insurance Strategy](https://www.in
 
 Some of this is out of your control. Some of it isn't.
 
-**Harden your home.** [California's Safer from Wildfires regulation](https://www.insurance.ca.gov/01-consumers/200-wrr/Safer-from-Wildfires.cfm) requires insurers to offer discounts for specific mitigation steps, including a Class A fire-rated roof, ember- and fire-resistant vents, enclosed eaves, upgraded multi-paned windows, a 5-foot ember-resistant zone around the house, a 6-inch non-combustible base on exterior walls, clearing vegetation under decks, and maintaining defensible space. The FAIR Plan also offers [wildfire hardening discounts](https://www.insurance.ca.gov/01-consumers/200-wrr/California-FAIR-Plan.cfm) for residential policyholders. Ask your insurance professional which improvements your specific carriers actually credit, and how much, before you spend money on them.
+**Harden your home.** [California's Safer from Wildfires regulation](https://www.insurance.ca.gov/01-consumers/200-wrr/Safer-from-Wildfires.cfm) requires insurers to offer discounts for specific mitigation steps, including a Class A fire-rated roof, ember- and fire-resistant vents, enclosed eaves, upgraded multi-paned windows, a 5-foot ember-resistant zone around the house, a 6-inch non-combustible base on exterior walls, clearing vegetation under decks, and [maintaining defensible space](https://closingwithcaila.com/blog/fire-hazard-severity-zones-foothills-california). The FAIR Plan also offers [wildfire hardening discounts](https://www.insurance.ca.gov/01-consumers/200-wrr/California-FAIR-Plan.cfm) for residential policyholders. Ask your insurance professional which improvements your specific carriers actually credit, and how much, before you spend money on them.
 
 **Look into your neighborhood.** Community-level programs like Firewise USA can also qualify for discounts under Safer from Wildfires. If your street or HOA isn't part of one yet, it might be worth rallying a few neighbors to start. It's a shared project that can lower premiums for everyone on the block.
 
